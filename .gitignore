@@ -1,0 +1,11 @@
+Pentaho/
+*.zip
+*.jar
+*.pdf
+*.env
+*.bak
+*.backup.*
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
